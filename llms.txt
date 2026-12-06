@@ -1,0 +1,8 @@
+# Maison L'Kamm
+> Boutique en ligne en Tunisie : parfums, vêtements old money, chaussures, accessoires et produits personnalisés. Prix en TND, paiement simulé (projet de démonstration).
+
+## Pages principales
+- [Accueil](https://kam-red.vercel.app/): présentation de la boutique, catégories (parfums, vêtements, chaussures, accessoires, produits personnalisés) et sélection du moment. Le site est à page unique : la boutique, les catégories, les produits et le contact s'affichent sur cette même adresse.
+
+## Contact
+- Téléphone et WhatsApp : +216 96 937 437
